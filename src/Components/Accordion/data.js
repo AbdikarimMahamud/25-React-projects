@@ -28,17 +28,8 @@ const data = [
     id: 6,
     question: "What does CSS Flexbox do?",
     answer: "Flexbox arranges and aligns items in a one-dimensional row or column layout."
-  },
-  {
-    id: 7,
-    question: "What is state in React?",
-    answer: "State is built-in data managed within a component that triggers a re-render when updated."
-  },
-  {
-    id: 8,
-    question: "What does API stand for?",
-    answer: "API stands for Application Programming Interface."
   }
+
 ];
 
 

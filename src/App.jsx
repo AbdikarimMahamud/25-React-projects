@@ -1,5 +1,6 @@
 import React from "react"
 import './index.css'
+import Accordion from "./Components/Accordion/Index.jsx"
 
 
 function App() {
@@ -11,8 +12,8 @@ function App() {
   const className=showResponse?"answer":""
   return (
     <>
-   
-   
+  
+   <Accordion/>
     </>
   )
 }
