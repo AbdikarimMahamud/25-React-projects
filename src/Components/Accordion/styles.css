@@ -5,26 +5,50 @@
 }
 
 body{
-    
+    display: flex;
+
 }
 
 .item{
     display: flex;
     flex-direction: column;
     gap: 10px;
-  
+  min-width: 500px;
      gap: 5px;
     background: orange;
     padding: 10px;
+   
 }
 
+.item p{
+     animation:pop 0.6s ease-in-out
+}
+
+@keyframes pop{
+    from{
+        transform: translateY(-4px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateY(0px)
+        ;
+        opacity: 1;
+    }
+}
+
+.item span{
+    cursor: pointer;
+    font-weight: 900;
+    font-size: 20px;
+}
 .accordion{
     display: flex;
     gap: 10px;
     flex-direction: column;
     justify-content: center;
     margin: 0 auto;
-    margin-top: 5vh;
+    margin-top: 4vh;
 }
 
 .title{
@@ -32,4 +56,21 @@ body{
     justify-content: space-between;
   
    
+}
+
+button{
+
+    display: flex;
+    width: 160px;
+    text-align: center;
+    margin: 0 auto;
+        margin-top: 20px;
+        justify-content: center;
+        background: rgb(29, 20, 2);
+        padding: 10px;
+        box-sizing: border-box;
+        border: none;
+        color: orange;
+        cursor: pointer;
+        
 }

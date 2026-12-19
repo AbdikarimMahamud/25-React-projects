@@ -3,17 +3,50 @@ import data from './data'
 import '../Accordion/styles.css'
 
 export default function Accordion(){
+const [selected,setSelected]=React.useState('')
+const [enableMultiSelection,setenableMultiSelection]=React.useState(false)
+const [MutipleSelections,setMultipleSelections]=React.useState([])
+
+    function handleSelection(id){
+         setSelected(id===selected?null:id)
+
+
+    }
+
+    function handleMultiSelection(id){
+     let MultiplesArray=[...MutipleSelections]
+     let currentIdIndex=MultiplesArray.indexOf(id)
+
+     if (currentIdIndex===-1){
+        MultiplesArray.push(id)
+     }
+     else{
+        MultiplesArray.splice(id,1)
+     }
+     
+     setMultipleSelections(MultiplesArray)
+   
+     console.log(MutipleSelections)
+    }
     return(
+      <>
+       <button
+       onClick={()=>setenableMultiSelection(enableMultiSelection=>!enableMultiSelection)}
+       >Enable Muti-selection</button>
+   
+      
     <div className="wrapper">
       <div className="accordion">
        {data && data.length>0?
-     data.map(data=>
-        <div className="item">
+     data.map((data)=>
+        <div className="item" key={data.id}>
          <div className="title">
              <h4>{data.question}</h4>
-             <span>+</span>
+             <span
+             onClick={enableMultiSelection?()=>handleMultiSelection(data.id):()=>handleSelection(data.id)}
+             >+</span>
          </div>
-         <p>{data.answer}</p>
+        {selected===data.id? <p>{data.answer}</p>:""}
         </div>
        
      )
@@ -21,6 +54,6 @@ export default function Accordion(){
        }
         </div>  
     </div>
-
+ </>
     )
 }
