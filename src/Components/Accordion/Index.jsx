@@ -21,18 +21,25 @@ const [MutipleSelections,setMultipleSelections]=React.useState([])
         MultiplesArray.push(id)
      }
      else{
-        MultiplesArray.splice(id,1)
+       MultiplesArray.splice(MultiplesArray.indexOf(id), 1)
      }
      
      setMultipleSelections(MultiplesArray)
    
      console.log(MutipleSelections)
     }
+
+    function handleToggle(){
+        setenableMultiSelection(enableMultiSelection=>!enableMultiSelection)
+        setSelected(false)
+        setMultipleSelections([])
+
+    }
     return(
       <>
        <button
-       onClick={()=>setenableMultiSelection(enableMultiSelection=>!enableMultiSelection)}
-       >Enable Muti-selection</button>
+       onClick={()=>handleToggle()}
+       >{enableMultiSelection?"Disable Muti-selection":"Enable Multi-selection"}</button>
    
       
     <div className="wrapper">
@@ -46,7 +53,7 @@ const [MutipleSelections,setMultipleSelections]=React.useState([])
              onClick={enableMultiSelection?()=>handleMultiSelection(data.id):()=>handleSelection(data.id)}
              >+</span>
          </div>
-        {selected===data.id? <p>{data.answer}</p>:""}
+        {selected===data.id|| MutipleSelections.includes(data.id)? <p>{data.answer}</p>:""}
         </div>
        
      )
