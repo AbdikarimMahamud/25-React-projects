@@ -14,6 +14,9 @@ setSelectedStars(prevSelection=>prevSelection.includes(currentStar)?prevSelectio
 )
 }
 
+function handleMouse(mouse){
+console.log(mouse)
+}
 
  
 
@@ -21,6 +24,7 @@ setSelectedStars(prevSelection=>prevSelection.includes(currentStar)?prevSelectio
    <div id={styles.starContainer}>
 <button
 onClick={()=>selectStar('button1')}
+onMouseLeave={()=>handleMouse("button1")}
 ><FontAwesomeIcon icon={selectedStars.includes("button1")?faSolidStar:faRegularStar}/></button>
     
 <button
