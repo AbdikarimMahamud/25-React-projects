@@ -1,0 +1,17 @@
+
+.RandomColorGenerator{
+  
+    display: flex;
+  gap: 50%;
+  flex-direction: column;
+    justify-content: flex-start;
+  margin-bottom: 30px;
+  text-align: center;
+  height: 90vh;
+  min-width: 100vw;
+    max-width: 100%;
+}
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+}

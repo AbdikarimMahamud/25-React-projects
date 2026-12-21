@@ -1,19 +1,18 @@
 import React from "react"
 import './index.css'
 import Accordion from "./Components/Accordion/Index.jsx"
+import RandomColorGenerator from "./Components/Random_Color_Generator/index.jsx"
+import ColorGenTutorial from "./Components/tutorialColorGen/index.jsx"
 
 
 function App() {
-  const [showResponse,setShowResponse]=React.useState(false)
-  function showAnswer(){
-    setShowResponse(showResponse=>!showResponse)
-  }
-  const status=showResponse? "a nasty animal that lives on skunk tress":""
-  const className=showResponse?"answer":""
+ 
   return (
     <>
   
    <Accordion/>
+   <RandomColorGenerator/>
+   <ColorGenTutorial/>
     </>
   )
 }

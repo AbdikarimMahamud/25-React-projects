@@ -36,7 +36,7 @@ const [MutipleSelections,setMultipleSelections]=React.useState([])
 
     }
     return(
-      <>
+      <div className='Accordion'>
        <button
        onClick={()=>handleToggle()}
        >{enableMultiSelection?"Disable Muti-selection":"Enable Multi-selection"}</button>
@@ -61,6 +61,6 @@ const [MutipleSelections,setMultipleSelections]=React.useState([])
        }
         </div>  
     </div>
- </>
+ </div>
     )
 }
