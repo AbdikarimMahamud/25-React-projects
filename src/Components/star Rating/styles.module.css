@@ -1,0 +1,24 @@
+#starContainer {
+  width: 100vw;
+  height: 100vh; /* Use vh instead of vw so it's screen height, not width */
+  background: rgb(198, 8, 8);
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Prevents buttons from stretching vertically */
+  gap: 2px;
+  padding: 10px;
+}
+
+#starContainer button {
+  width: fit-content;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+  height: 40px;
+  color: black;
+  background: none;
+  cursor: pointer;
+}
+
+

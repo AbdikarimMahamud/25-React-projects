@@ -3,6 +3,7 @@ import './index.css'
 import Accordion from "./Components/Accordion/Index.jsx"
 import RandomColorGenerator from "./Components/Random_Color_Generator/index.jsx"
 import ColorGenTutorial from "./Components/tutorialColorGen/index.jsx"
+import StarRating from "./Components/star Rating/index.jsx"
 
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
    <Accordion/>
    <RandomColorGenerator/>
    <ColorGenTutorial/>
+   <StarRating/>
     </>
   )
 }
