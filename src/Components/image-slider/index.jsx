@@ -4,11 +4,12 @@ export default function ImageSlider({ url , limit}){
 
     const [images,setImages]=React.useState([])
     const [currentSlide,setCurrentSlide]=React.useState(0)
-
+  const [errorMessage,setErrorMessage]=React.useState("")
     const [Loading,setLoading]=React.useState(false)
    
    async function fetchImages(getUrl){
     try{
+        setLoading(true)
         const response=await fetch(getUrl)
         if (!response.ok){
             throw new Error(`response failed with details:${response.status}`)
@@ -23,6 +24,7 @@ export default function ImageSlider({ url , limit}){
 
     catch(error){
         setLoading(false)
+        setErrorMessage(error.message)
         console.log(error.message)
 
     }
@@ -33,6 +35,18 @@ export default function ImageSlider({ url , limit}){
             fetchImages(url)
         }
     },[url])
+
+    if(Loading){
+        return (
+            <h4>Loading data please wait</h4>
+        )
+    }
+
+    if (errorMessage){
+        return (
+            <h4>{errorMessage}</h4>
+        )
+    }
     return(
         <>
          
