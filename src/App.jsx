@@ -16,7 +16,7 @@ function App() {
    <RandomColorGenerator/>
    <ColorGenTutorial/>
    <StarRating/>
-   <ImageSlider url={'https://picsum.photos/v2/list'} limit={'10'}/>
+   <ImageSlider url={'https://picsum.photos/v2/list'} limit={'32'}/>
     </>
   )
 }
