@@ -2,4 +2,9 @@
     background: rgb(138, 138, 245);
     min-width: 100vw;
     min-height: 100vh;
+    padding: 20px;
+}
+
+.menu .menu {
+    padding-left: 24px;
 }
