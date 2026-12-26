@@ -1,0 +1,12 @@
+.imageContainer{
+    display: grid;
+    padding: 20px;
+    grid-template-columns: repeat(3,300px);
+    width: 100%;
+    justify-content: center;
+    grid-auto-rows: 120px;
+    grid-gap: 20px;
+    text-align: center;
+}
+
+h1

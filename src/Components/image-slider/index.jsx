@@ -1,4 +1,6 @@
+import { faHourglass1 } from "@fortawesome/free-solid-svg-icons"
 import React from "react"
+import './index.css'
 
 export default function ImageSlider({ url , limit}){
 
@@ -38,7 +40,9 @@ export default function ImageSlider({ url , limit}){
     },[url])
 
     if(Loading){
+        console.log("loading")
         return (
+            
             <h4>Loading data please wait</h4>
         )
     }
@@ -52,9 +56,11 @@ export default function ImageSlider({ url , limit}){
     return(
         <>
          
-        <div className="container">
+        <div className="imageContainer">
             
-
+      {images.slice(0,limit).map(image=>(
+        <img width={120} key={image.id} src={image.download_url}></img>
+      ))}
             
         </div>
             
