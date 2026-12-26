@@ -2,6 +2,8 @@ import { faHourglass1 } from "@fortawesome/free-solid-svg-icons"
 import React from "react"
 import './index.css'
 import { BsArrowLeftCircleFill, BsArrowRightCircleFill } from 'react-icons/bs'
+import { IoMdArrowDroprightCircle } from "react-icons/io"
+import { Images } from "openai/resources"
 
 export default function ImageSlider({ url , limit}){
 
@@ -58,11 +60,18 @@ export default function ImageSlider({ url , limit}){
     }
 
     function handlePrevious(){
-        
+       currentSlide===0?
+       setCurrentSlide(images.length-1)
+       :
+       setCurrentSlide(prevslide=>prevslide-1)
     }
+    
 
     function handleNext(){
-
+       currentSlide===Images.length-1?
+       setCurrentSlide(0)
+       :
+       setCurrentSlide(prevSlide=>prevSlide+1)
     }
     
     return(
@@ -70,20 +79,18 @@ export default function ImageSlider({ url , limit}){
          
         <div className="Container">
             
-          <BsArrowLeftCircleFill className="arrow arrow-left"/>
+          <BsArrowLeftCircleFill onClick={handlePrevious} className="arrow arrow-left"/>
 <div className="images">
-  {images && images.length ? images.slice(0,limit).map(image=>(
-    <img width={200} key={image.id} src={image.download_url} alt={image.author}/>
-)) : null}
+{images && images.length? <img src={images[currentSlide].download_url}/>:null}
 </div>
 
 
-<BsArrowRightCircleFill className="arrow arrow-right"/>
+<BsArrowRightCircleFill onClick={handleNext} className="arrow arrow-right"/>
           
 <span className="circle-indicators">
   {images && images.length
-    ? images.map((_, index) => (
-        <button key={index} className="current-indicator"></button>
+    ? images.map((image, index) => (
+        <button  key={index} onClick={()=>setCurrentSlide(index)}  className={currentSlide === index ? "current-indicator currentImage" : "current-indicator"}></button>
       ))
     : null}
 </span>

@@ -1,6 +1,7 @@
 .Container{
     display: flex;
     justify-content: center;
+    flex-direction: column;
     gap: 10px;
     padding: 50px;
     width: 100%;
@@ -17,28 +18,37 @@
 }
 
 .images img{
-    width: 100%;
-    height: 100%;
+    width: 80%;
+    height: 50%;
+    margin: 0 auto;
     object-fit: cover;
 }
 
 .arrow{
     position: absolute;
     top: 50%;
-   
+    
     z-index: 1;
     font-size: 2.5rem;
     color: white;
     background: rgb(25, 135, 84);
     border-radius: 50%;
     cursor: pointer;
+
+    &:active{
+        color: green;
+    }
 }
 
 .arrow-left{
     left: 1rem;
+    padding-left: 5px;
+    background: transparent;
 }
 .arrow-right{
     right: 1rem;
+     padding-right: 5px;
+    background: transparent;
 }
 
 
@@ -52,13 +62,23 @@
     display: flex;
     width: 40px;
     height: 40px;
-    position: absolute;
-    bottom: 1rem;
+    margin-left: 15%;
+   margin-bottom: 10px;
+   margin-top: -10px;
+  
+   
     gap: 4px;
   
 }
-.circle-indicators button{
-      border-radius: 50%;
+
+.current-indicator{
     background: #fff;
    
+    width: 60px;
+    height: 30px;
+     border-radius: 50%;
 }
+.currentImage{
+    background: rgb(25, 135, 84);
+}
+
