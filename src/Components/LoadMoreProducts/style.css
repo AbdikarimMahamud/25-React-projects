@@ -1,16 +1,51 @@
 .container{
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     padding: 20px;
-    justify-content: center;
+   min-width: auto;
+    min-height: auto;
+    gap: 20px;
     background: rgb(247, 235, 204);
-    gap: 10px;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
 }
 
 .product{
-    border: 2px solid black;
-    padding: 5px;
-    margin-right: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    animation: popUp 0.8s ease-in-out;
 }
 
+@keyframes popUp{
+    from{
+        transform: translateX(-5%);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.product img{
+    width: 100%;
+    max-width: 150px;
+    aspect-ratio: 1;
+    object-fit: contain;
+    box-sizing: border-box;
+    border: 2px solid black;
+    padding: 5px;
+}
+
+.product p{
+    margin: 10px 0 0;
+}
 
