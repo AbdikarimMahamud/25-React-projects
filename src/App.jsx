@@ -15,12 +15,12 @@ function App() {
   return (
     <>
   
-   <Accordion/>
+   {/* <Accordion/>
    <RandomColorGenerator/>
    <ColorGenTutorial/>
    <StarRating/>
    <ImageSlider url={'https://picsum.photos/v2/list'} limit={'10'}/>
-   <LoadMoreProducts/>
+   <LoadMoreProducts/> */}
    <TreeViewMenu menus={sideMenu}/>
     </>
   )
