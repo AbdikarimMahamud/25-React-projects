@@ -9,4 +9,9 @@
     text-align: center;
 }
 
-h1
+.error-container{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}

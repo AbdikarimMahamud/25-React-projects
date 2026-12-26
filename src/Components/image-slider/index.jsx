@@ -40,10 +40,12 @@ export default function ImageSlider({ url , limit}){
     },[url])
 
     if(Loading){
-        console.log("loading")
+      
         return (
-            
-            <h4>Loading data please wait</h4>
+            <div className="error-container">
+                 <h1>Loading data please wait</h1>
+            </div>
+           
         )
     }
 
