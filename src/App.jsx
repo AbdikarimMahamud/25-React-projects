@@ -6,6 +6,7 @@ import ColorGenTutorial from "./Components/tutorialColorGen/index.jsx"
 import StarRating from "./Components/star Rating/index.jsx"
 import ImageSlider from "./Components/image-slider/index.jsx"
 import LoadMoreProducts from "./Components/LoadMoreProducts/index.jsx"
+import TreeViewMenu from "./Components/Tree-view/index.jsx"
 
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
    <StarRating/>
    <ImageSlider url={'https://picsum.photos/v2/list'} limit={'10'}/>
    <LoadMoreProducts/>
+   <TreeViewMenu/>
     </>
   )
 }
