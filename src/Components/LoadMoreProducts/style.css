@@ -11,7 +11,7 @@
 
 .products{
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 20px;
 }
 
@@ -37,11 +37,12 @@
 
 .product img{
     width: 100%;
-    max-width: 150px;
+   
     aspect-ratio: 1;
     object-fit: contain;
     box-sizing: border-box;
     border: 2px solid black;
+    background: rgb(238, 231, 238);
     padding: 5px;
 }
 
