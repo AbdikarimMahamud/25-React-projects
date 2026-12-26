@@ -25,7 +25,7 @@ export default function ImageSlider({ url , limit}){
         if (data){
             setLoading(false)
             setImages(data)
-            console.log(data)
+        
         }
     }
 
