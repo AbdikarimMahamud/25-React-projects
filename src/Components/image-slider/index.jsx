@@ -61,14 +61,15 @@ export default function ImageSlider({ url , limit}){
          
         <div className="Container">
             
-            
-                <BsArrowLeftCircleFill className="arrow arrow-left"/>
-          {images && images.map(image=>(
-            
-          ))}
-            
-          
-          
+          <BsArrowLeftCircleFill className="arrow arrow-left"/>
+<div className="images">
+  {images && images.length ? images.slice(0,limit).map(image=>(
+    <img width={200} key={image.id} src={image.download_url} alt={image.author}/>
+)) : null}
+</div>
+
+
+<BsArrowRightCircleFill className="arrow arrow-right"/>
           
         </div>
             
