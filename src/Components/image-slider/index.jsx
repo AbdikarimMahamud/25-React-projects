@@ -6,9 +6,10 @@ import { BsArrowLeftCircleFill, BsArrowRightCircleFill } from 'react-icons/bs'
 export default function ImageSlider({ url , limit}){
 
     const [images,setImages]=React.useState([])
-    const [currentSlide,setCurrentSlide]=React.useState(0)
+
   const [errorMessage,setErrorMessage]=React.useState("")
     const [Loading,setLoading]=React.useState(false)
+    const [currentSlide,setCurrentSlide]=React.useState(0)
    
    async function fetchImages(getUrl){
     try{
@@ -54,6 +55,14 @@ export default function ImageSlider({ url , limit}){
         return (
             <h4>{errorMessage}</h4>
         )
+    }
+
+    function handlePrevious(){
+        
+    }
+
+    function handleNext(){
+
     }
     
     return(
