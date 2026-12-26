@@ -1,9 +1,24 @@
 import React from "react"
 
+export default function ImageSlider({ url , limit}){
 
-export default function ImageSlider(){
+    const [images,setImages]=React.useState([])
+    const [currentSlide,setCurrentSlide]=React.useState(0)
+   
+   
 
+    React.useEffect(()=>{
+        if (url){
+            fetchImages(url)
+        }
+    },[url])
     return(
-        <h1></h1>
+        <>
+         
+        <div className="container">
+
+        </div>
+            
+        </>
     )
 }
