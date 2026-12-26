@@ -68,7 +68,7 @@ export default function ImageSlider({ url , limit}){
     
 
     function handleNext(){
-       currentSlide===Images.length-1?
+       currentSlide===images.length-1?
        setCurrentSlide(0)
        :
        setCurrentSlide(prevSlide=>prevSlide+1)
