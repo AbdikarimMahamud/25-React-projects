@@ -18,7 +18,7 @@ async function fetchProducts(){
     }
 
     const data = await response.json()
-    setProducts(data.products)
+    setProducts(prevProducts=>[...prevProducts,...data.products])
     console.log(data)
   }
   catch(error){
@@ -33,7 +33,7 @@ React.useEffect(()=>{
   fetchProducts()
 },[count])
 
-console.log('Loading is', Loading)
+
 
 if (Loading){
   return <h1>Loading data please wait</h1>
@@ -41,10 +41,8 @@ if (Loading){
 
 return(
   <div className="container">
-    {products.map(product => (
-      <p key={product.id}>{product.title}</p>
-    ))}
-    <button onClick={() => setCount(count + 1)}>Load More products</button>
+      
+    
   </div>
 )
 }
