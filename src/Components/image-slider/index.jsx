@@ -71,6 +71,13 @@ export default function ImageSlider({ url , limit}){
 
 <BsArrowRightCircleFill className="arrow arrow-right"/>
           
+<span className="circle-indicators">
+  {images && images.length
+    ? images.map((_, index) => (
+        <button key={index} className="current-indicator"></button>
+      ))
+    : null}
+</span>
         </div>
             
         </>
