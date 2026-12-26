@@ -1,6 +1,7 @@
 import { faHourglass1 } from "@fortawesome/free-solid-svg-icons"
 import React from "react"
 import './index.css'
+import { BsArrowLeftCircleFill, BsArrowRightCircleFill } from 'react-icons/bs'
 
 export default function ImageSlider({ url , limit}){
 
@@ -60,9 +61,7 @@ export default function ImageSlider({ url , limit}){
          
         <div className="imageContainer">
             
-      {images.slice(0,limit).map(image=>(
-        <img width={120} key={image.id} src={image.download_url}></img>
-      ))}
+     
             
         </div>
             
