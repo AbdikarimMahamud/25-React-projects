@@ -4,6 +4,8 @@ export default function ImageSlider({ url , limit}){
 
     const [images,setImages]=React.useState([])
     const [currentSlide,setCurrentSlide]=React.useState(0)
+
+    const [Loading,setLoading]=React.useState(false)
    
    async function fetchImages(getUrl){
     try{
@@ -14,11 +16,13 @@ export default function ImageSlider({ url , limit}){
         }
             const data= await response.json()
         if (data){
+            setLoading(false)
             setImages(data)
         }
     }
 
     catch(error){
+        setLoading(false)
         console.log(error.message)
 
     }
