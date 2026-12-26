@@ -1,14 +1,15 @@
 import React from 'react'
 import {sideMenu} from './data.js'
+import MenuList from './MenuList.jsx'
 
 
-export default function TreeViewMenu(){
+export default function TreeViewMenu({menus=[]}){
 
 
 
     return(
         <div className="sidebar">
-            <h1>good</h1>
+            <MenuList list={menus}/>
         </div>
     )
 }
