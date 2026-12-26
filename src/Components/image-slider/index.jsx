@@ -59,10 +59,17 @@ export default function ImageSlider({ url , limit}){
     return(
         <>
          
-        <div className="imageContainer">
+        <div className="Container">
             
-     
             
+                <BsArrowLeftCircleFill className="arrow arrow-left"/>
+          {images && images.map(image=>(
+            
+          ))}
+            
+          
+          
+          
         </div>
             
         </>

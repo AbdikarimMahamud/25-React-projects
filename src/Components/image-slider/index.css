@@ -1,14 +1,22 @@
-.imageContainer{
-    display: grid;
-    padding: 20px;
-    grid-template-columns: repeat(3,300px);
+.Container{
+   display: flex;
     width: 100%;
     justify-content: center;
-    grid-auto-rows: 120px;
-    grid-gap: 20px;
+    padding: 10px;
     text-align: center;
     background: #dbff;
+   
+    
+    height: 100vh;
 }
+.images{
+     display: grid;
+   
+    grid-template-columns: repeat(3,300px);
+     grid-auto-rows: 120px;
+    grid-gap: 20px;
+}
+
 
 .error-container{
     display: flex;
